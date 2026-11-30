@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-30
+
+### Changed
+
+- Released from its own repository, [emu198x/konami-scc](https://github.com/emu198x/konami-scc), with its history. No change to the code.
+
+## [0.1.0]
+
 ### Added
 
-- Konami SCC and SCC-I (SCC+) wavetable sound chips: five channels of 32-byte waveforms, as on Konami's MSX MegaROM cartridges. First release, at 0.1.0.
+- Konami SCC and SCC-I (SCC+) wavetable sound chips: five channels of 32-byte waveforms, as on Konami's MSX MegaROM cartridges.
